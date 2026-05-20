@@ -1,0 +1,21 @@
+# Python önbellek dosyaları 
+__pycache__/
+*.pyc
+
+# Sanal ortam veya kurulum dosyaları
+.sh
+.conda/
+venv/
+
+# Büyük Veri ve Model Klasörleri 
+data/
+new_data/
+faiss_index/
+
+# Geçici deneme klasörleri ve rapor çıktıları
+deneme/
+deneme.py
+final_reports/
+ft_reports_produced/
+APNEA_EVENTNET/
+TEST_OUTPUT_DOCTOR_MODE_AUTOPSGRESULTS/
